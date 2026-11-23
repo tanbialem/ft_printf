@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   allput.c                                          :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: username <username@student.42tokyo.jp>    #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/03 12:20:37 by username         #+#    #+#              */
-/*   Updated: 2026/11/09 20:24:04 by username        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   allput.c                                           :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: tbiais-l <tbiais-l@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/03 12:20:37 by tbiais-l          #+#    #+#             */
+/*   Updated: 2026/11/04 11:12:01 by tbiais-l         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -20,17 +20,6 @@ void	ft_putchar(char str)
 	return (0);
 }
 
-int	ft_putstr(char *str)
+void	ft_putstr(char *str)
 {
-	int	i;
-
-	if (!str)
-		return (-1);
-	i = 0;
-	while (str[i])
-	{
-		ft_putchar(str[i]);
-		i++;
-	}
-	return (0);
 }
