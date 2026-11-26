@@ -1,12 +1,12 @@
 /* ************************************************************************** */
 /*                                                                            */
-/*                                                       :::      ::::::::    */
-/*   allput.c                                          :+:      :+:    :+:    */
-/*                                                   +:+ +:+         +:+      */
-/*   By: tbiais-l <tbiais-l@student.42.fr>         #+#  +:+       +#+         */
-/*                                               +#+#+#+#+#+   +#+            */
-/*   Created: 2026/11/03 12:20:37 by tbiais-l         #+#    #+#              */
-/*   Updated: 2026/11/13 09:09:07 by tbiais-l        ###   ########.fr        */
+/*                                                        :::      ::::::::   */
+/*   allput.c                                           :+:      :+:    :+:   */
+/*                                                    +:+ +:+         +:+     */
+/*   By: tbiais-l <tbiais-l@student.42.fr>          +#+  +:+       +#+        */
+/*                                                +#+#+#+#+#+   +#+           */
+/*   Created: 2026/11/03 12:20:37 by tbiais-l          #+#    #+#             */
+/*   Updated: 2026/11/26 16:46:18 by tbiais-l         ###   ########.fr       */
 /*                                                                            */
 /* ************************************************************************** */
 
@@ -66,7 +66,7 @@ int	ft_putnbr(long n)
 	return (len);
 }
 
-int	ft_puthex(unsigned int nb, char c)
+int	ft_puthex(unsigned long int nb, char c)
 {
 	int		i;
 	int		len;
@@ -111,6 +111,8 @@ int	ft_putptr(void *ptr)
 	len += tmp;
 	return (len);
 }
+
+#include <stdio.h>
 
 // int	main(void)
 // {
